@@ -8,6 +8,17 @@ Acceptance tests
 
 ![Recording 2024-03-11 201013](https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/50899120/1d5944ab-94b2-49c6-89f9-cfce7a517cb8)
 
+[**AT-1.2.1**](../issues/#160)
+
+![Recording 2024-03-11 204305](https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/50899120/6fec25ac-39c4-4f7f-b9ac-dbbcd09ff63f)
+
+[**AT-1.3.1**](../issues/#162)
+
+![Recording 2024-03-11 204410](https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/50899120/1fd138ee-877f-4410-9660-97d061c1e735)
+
+[**AT-1.4.1**](../issues/#166)
+
+![Recording 2024-03-11 204505](https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/50899120/ea3ac62d-b288-4624-bd79-8a1daab96d0f)
 
 [**AT-3.1.1**](../issues/#144)
 
@@ -25,6 +36,21 @@ Acceptance tests
 
 ![DeleteUser](https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/146997545/b27e0619-69ce-4977-9220-f29f4b95970e)
 
+[**AT-4.1.1**](../issues/#137)
+
+![Recording 2024-03-11 205236](https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/50899120/189553d9-b6c4-475d-841d-aec07f380e28)
+
+[**AT-4.2.1**](../issues/#139)
+
+![Recording 2024-03-11 205735](https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/50899120/e1c72d52-d2cd-4ab9-9001-7c9cca264714)
+
+[**AT-4.3.1**](../issues/#141)
+
+![Recording 2024-03-11 210120](https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/50899120/1d59d25f-a2f9-4417-b89a-a3e2457f4e57)
+
+[**AT-4.4.1**](../issues/#143)
+
+![Recording 2024-03-11 210209](https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/50899120/2225849f-dc6a-461b-96d8-f42702bb0d29)
 
 [**AT-5.1.1**](../issues/#147)
 
