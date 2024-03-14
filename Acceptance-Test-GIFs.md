@@ -1,5 +1,10 @@
 # Acceptance tests
 
+*********
+TESTING OUT HOW A VIDEO UPLOAD LOOKS:
+https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/80697611/13004ef4-b9d6-4cd0-bf5e-4d2b74f6c0d2
+*********
+
 [**AT-0.1.1**](../issues/168)
 
 ![browse](https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/146997545/7d4f2920-5144-440e-bfbd-bf77beb6fe24)
