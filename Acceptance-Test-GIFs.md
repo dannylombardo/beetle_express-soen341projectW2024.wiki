@@ -94,6 +94,11 @@ https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/15784
 # US 5.2.0: Read Reservation Information
  Links to [**AT-5.2.1**](../issues/149)
 
+
+https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/157846531/add10fcb-8737-4409-a456-e4ccc8279d0e
+
+
+
 ![ReadRes](https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/146997545/67486aa9-10d9-4e78-85b0-a2fefdba314e)
 
 # US 5.3.0: Update Reservation Information
