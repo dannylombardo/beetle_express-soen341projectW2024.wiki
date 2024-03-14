@@ -92,7 +92,9 @@ https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/15784
 # US 5.1.0: Create Reservation
  Links to [**AT-5.1.1**](../issues/147)
 
-![CreateRes](https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/146997545/03eb02cc-8977-4ce9-a744-94da30b4d9cd)
+
+https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/157846531/24affb87-787b-4717-b970-cc173665dedd
+
 
 # US 5.2.0: Read Reservation Information
  Links to [**AT-5.2.1**](../issues/149)
