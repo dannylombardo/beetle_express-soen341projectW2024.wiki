@@ -82,6 +82,9 @@ https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/15784
  Links to [**AT-4.3.1**](../issues/141)
 
 
+https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/157846531/b7cf5e57-e27d-4300-aae1-95efbfe58704
+
+
 
 # US 4.4.0: Delete Vehicle
  Links to [**AT-4.4.1**](../issues/143)
