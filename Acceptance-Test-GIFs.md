@@ -107,7 +107,3 @@ https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/15784
 
 https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/157846531/fd44f616-0e8b-4b22-ac9d-326a591ab4a3
 
-
-
-![DeleteRes](https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/146997545/7c808199-3094-4a5b-bdd2-be2219d422db)
-
