@@ -66,13 +66,15 @@ https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/15784
  Links to [**AT-4.1.1**](../issues/137)
 
 
+https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/157846531/933ee805-103c-45f1-9f43-23128fbe93c6
+
+
 
 # US 4.2.0: Read Vehicle Information
  Links to [**AT-4.2.1**](../issues/139)
 
 
 https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/157846531/d45e096b-48de-4dcf-ba8c-ac03084f8d68
-
 
 
 
@@ -106,7 +108,6 @@ https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/15784
 
 
 https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/157846531/9bf292fc-ae2e-436d-b50d-fe3b0fc7e987
-
 
 
 
