@@ -105,7 +105,9 @@ https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/15784
 # US 5.3.0: Update Reservation Information
  Links to [**AT-5.3.1**](../issues/170)
 
-![UpdateRes](https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/146997545/e39fffb4-e29d-45b8-ab02-d909a1f4c6cd)
+
+https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/157846531/d3704ea5-f066-4b54-9cee-f77a553c55a4
+
 
 # US 5.4.0: Delete Reservation 
  Links to [**AT-5.4.1**](../issues/153)
