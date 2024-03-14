@@ -1,6 +1,8 @@
 # Acceptance Tests
 
-The GIFs below show the acceptance test videos for all user stories covered in sprint 2. The features covered are browse vehicles,user side operations, and CRUD on users, vehicles and reservation. Each GIF is linked to an acceptance test. 
+The GIFs below show the acceptance test videos for all user stories covered in sprint 2. The features covered are browse vehicles, user side operations, and CRUD on users, vehicles and reservation. Each GIF is linked to an acceptance test.
+
+Note: If the videos don't render in the text, try using a different browser.
 
 *********
 TESTING OUT HOW A VIDEO UPLOAD LOOKS:
