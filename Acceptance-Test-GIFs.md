@@ -87,6 +87,10 @@ https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/15784
  Links to [**AT-4.4.1**](../issues/143)
 
 
+https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/157846531/da1a3353-aee8-41fc-9e1a-1e30bb6636f5
+
+
+
 
 # US 5.1.0: Create Reservation
  Links to [**AT-5.1.1**](../issues/147)
