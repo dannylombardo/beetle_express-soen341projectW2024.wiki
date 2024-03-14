@@ -99,8 +99,6 @@ https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/15784
 
 
 
-![ReadRes](https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/146997545/67486aa9-10d9-4e78-85b0-a2fefdba314e)
-
 # US 5.3.0: Update Reservation Information
  Links to [**AT-5.3.1**](../issues/170)
 
