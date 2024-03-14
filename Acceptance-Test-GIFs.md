@@ -4,14 +4,6 @@ The GIFs below show the acceptance test videos for all user stories covered in s
 
 Note: If the videos don't render in the text, try using a different browser.
 
-*********
-TESTING OUT HOW A VIDEO UPLOAD LOOKS:
-
-
-![testVideo1](https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/80697611/63761ea5-fff4-4650-84a2-de56885807f6)
-
-
-*********
 
 # US 0.1.0: Browse Vehicles for Rent
  Links to [**AT-0.1.1**](../issues/168)
