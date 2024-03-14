@@ -2,7 +2,17 @@
 
 *********
 TESTING OUT HOW A VIDEO UPLOAD LOOKS:
-<video src="https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/80697611/13004ef4-b9d6-4cd0-bf5e-4d2b74f6c0d2" controls="controls" style="max-width: 730px;"></video>
+<video src="https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/80697611/63761ea5-fff4-4650-84a2-de56885807f6" controls="controls" style="max-width: 730px;"></video>
+
+
+<video src="https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/80697611/63761ea5-fff4-4650-84a2-de56885807f6.mov" controls="controls" style="max-width: 730px;"></video>
+
+
+![testVideo1](https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/80697611/63761ea5-fff4-4650-84a2-de56885807f6)
+![testVideo2](https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/80697611/63761ea5-fff4-4650-84a2-de56885807f6.mov)
+
+
+
 *********
 
 # US 0.1.0: Browse Vehicles for Rent
