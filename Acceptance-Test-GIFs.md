@@ -4,10 +4,6 @@ The GIFs below show the acceptance test videos for all user stories covered in s
 
 *********
 TESTING OUT HOW A VIDEO UPLOAD LOOKS:
-<video src="https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/80697611/63761ea5-fff4-4650-84a2-de56885807f6" controls="controls" style="max-width: 730px;"></video>
-
-
-<video src="https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/80697611/63761ea5-fff4-4650-84a2-de56885807f6.mov" controls="controls" style="max-width: 730px;"></video>
 
 
 ![testVideo1](https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/80697611/63761ea5-fff4-4650-84a2-de56885807f6)
