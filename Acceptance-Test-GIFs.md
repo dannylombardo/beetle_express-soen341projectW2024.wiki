@@ -44,8 +44,6 @@ TESTING OUT HOW A VIDEO UPLOAD LOOKS:
 https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/157846531/8a01ec81-3b3a-4ca8-b88d-8704403d8a7d
 
 
-![createUser](https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/146997545/5e2d415a-63a5-479b-a9c9-3c36f55c2b06)
-
 # US 3.2.0: Read User Information
 [**AT-3.2.1**](../issues/150)
 
