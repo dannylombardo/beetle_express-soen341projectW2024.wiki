@@ -47,6 +47,11 @@ https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/15784
 # US 3.2.0: Read User Information
 [**AT-3.2.1**](../issues/150)
 
+
+https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/157846531/56c9c36d-0d48-4f22-aaf2-4440d22859b8
+
+
+
 ![ReadUser](https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/146997545/a844321d-01d2-4e3a-a501-d83c90603519)
 
 # US 3.3.0: Update User Information
