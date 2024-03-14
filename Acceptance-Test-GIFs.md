@@ -2,33 +2,40 @@
 
 *********
 TESTING OUT HOW A VIDEO UPLOAD LOOKS:
-![something](https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/80697611/13004ef4-b9d6-4cd0-bf5e-4d2b74f6c0d2)
+https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/80697611/13004ef4-b9d6-4cd0-bf5e-4d2b74f6c0d2
 *********
 
+# US 0.1.0: Browse Vehicles for Rent
 [**AT-0.1.1**](../issues/168)
 
 ![browse](https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/146997545/7d4f2920-5144-440e-bfbd-bf77beb6fe24)
 
+# US 1.1.0: Start a Reservation
 [**AT-1.1.1**](../issues/158)
 
 ![Recording 2024-03-11 201013](https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/50899120/1d5944ab-94b2-49c6-89f9-cfce7a517cb8)
 
+# US 1.2.0: View a Reservation
 [**AT-1.2.1**](../issues/160)
 
 ![Recording 2024-03-11 204305](https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/50899120/6fec25ac-39c4-4f7f-b9ac-dbbcd09ff63f)
 
+# US 1.3.0: Modify a Reservation
 [**AT-1.3.1**](../issues/162)
 
 ![Recording 2024-03-11 204410](https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/50899120/1fd138ee-877f-4410-9660-97d061c1e735)
 
+# US 1.4.0: Cancel a Reservation
 [**AT-1.4.1**](../issues/166)
 
 ![Recording 2024-03-11 204505](https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/50899120/ea3ac62d-b288-4624-bd79-8a1daab96d0f)
 
+# US 3.1.0: Create Users
 [**AT-3.1.1**](../issues/144)
 
 ![createUser](https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/146997545/5e2d415a-63a5-479b-a9c9-3c36f55c2b06)
 
+# US 3.2.0: Read User Information
 [**AT-3.2.1**](../issues/150)
 
 ![ReadUser](https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/146997545/a844321d-01d2-4e3a-a501-d83c90603519)
