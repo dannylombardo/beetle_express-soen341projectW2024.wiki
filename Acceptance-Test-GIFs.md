@@ -11,7 +11,6 @@ TESTING OUT HOW A VIDEO UPLOAD LOOKS:
 ![testVideo1](https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/80697611/63761ea5-fff4-4650-84a2-de56885807f6)
 
 
-
 *********
 
 # US 0.1.0: Browse Vehicles for Rent
@@ -40,6 +39,10 @@ TESTING OUT HOW A VIDEO UPLOAD LOOKS:
 
 # US 3.1.0: Create Users
 [**AT-3.1.1**](../issues/144)
+
+
+https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/157846531/8a01ec81-3b3a-4ca8-b88d-8704403d8a7d
+
 
 ![createUser](https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/146997545/5e2d415a-63a5-479b-a9c9-3c36f55c2b06)
 
