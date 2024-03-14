@@ -61,8 +61,6 @@ https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/15784
 https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/157846531/bcf4de50-5137-4e45-bf18-c7ef6bfe8580
 
 
-![DeleteUser](https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/146997545/b27e0619-69ce-4977-9220-f29f4b95970e)
-
 # US 4.1.0: Create Vehicle
 [**AT-4.1.1**](../issues/137)
 
