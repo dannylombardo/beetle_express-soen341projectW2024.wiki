@@ -7,7 +7,6 @@ TESTING OUT HOW A VIDEO UPLOAD LOOKS:
 
 
 ![testVideo1](https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/80697611/63761ea5-fff4-4650-84a2-de56885807f6)
-![testVideo2](https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/80697611/63761ea5-fff4-4650-84a2-de56885807f6.mov)
 
 
 
@@ -15,8 +14,9 @@ TESTING OUT HOW A VIDEO UPLOAD LOOKS:
 
 # US 0.1.0: Browse Vehicles for Rent
 [**AT-0.1.1**](../issues/168)
+![browse](https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/80697611/0cf12017-3fe0-4796-84b8-4c9c25260056)
 
-![browse](https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/146997545/7d4f2920-5144-440e-bfbd-bf77beb6fe24)
+![browseTOBEDELETED](https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/146997545/7d4f2920-5144-440e-bfbd-bf77beb6fe24)
 
 # US 1.1.0: Start a Reservation
 [**AT-1.1.1**](../issues/158)
