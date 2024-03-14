@@ -14,7 +14,7 @@ TESTING OUT HOW A VIDEO UPLOAD LOOKS:
 *********
 
 # US 0.1.0: Browse Vehicles for Rent
-[**AT-0.1.1**](../issues/168)
+ Links to [**AT-0.1.1**](../issues/168)
 ![browse](https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/80697611/0cf12017-3fe0-4796-84b8-4c9c25260056)
 
 # US 1.1.0: Start a Reservation
