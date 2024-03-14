@@ -75,14 +75,17 @@ https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/80697
 
 ![CreateRes](https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/146997545/03eb02cc-8977-4ce9-a744-94da30b4d9cd)
 
+# US 5.2.0: Read Reservation Information
 [**AT-5.2.1**](../issues/149)
 
 ![ReadRes](https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/146997545/67486aa9-10d9-4e78-85b0-a2fefdba314e)
 
+# US 5.3.0: Update Reservation Information
 [**AT-5.3.1**](../issues/170)
 
 ![UpdateRes](https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/146997545/e39fffb4-e29d-45b8-ab02-d909a1f4c6cd)
 
+# US 5.4.0: Delete Reservation 
 [**AT-5.4.1**](../issues/153)
 
 ![DeleteRes](https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/146997545/7c808199-3094-4a5b-bdd2-be2219d422db)
