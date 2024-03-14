@@ -57,6 +57,10 @@ https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/15784
 # US 3.3.0: Update User Information
 [**AT-3.3.1**](../issues/154)
 
+
+https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/157846531/f3f3979c-2a4a-4d27-bf29-8c807b4969be
+
+
 ![UpdateUser](https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/146997545/1d8844a6-0836-4bc0-aec5-66d7b9a98875)
 
 # US 3.4.0: Delete User
