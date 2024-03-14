@@ -2,7 +2,7 @@
 
 *********
 TESTING OUT HOW A VIDEO UPLOAD LOOKS:
-<video src="https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/80697611/13004ef4-b9d6-4cd0-bf5e-4d2b74f6c0d2"></video>
+<video src="https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/80697611/13004ef4-b9d6-4cd0-bf5e-4d2b74f6c0d2" controls="controls" style="max-width: 730px;"></video>
 *********
 
 # US 0.1.0: Browse Vehicles for Rent
