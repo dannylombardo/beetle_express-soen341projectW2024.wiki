@@ -65,22 +65,23 @@ https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/15784
 # US 4.1.0: Create Vehicle
  Links to [**AT-4.1.1**](../issues/137)
 
-![Recording 2024-03-11 205236](https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/50899120/189553d9-b6c4-475d-841d-aec07f380e28)
+
 
 # US 4.2.0: Read Vehicle Information
  Links to [**AT-4.2.1**](../issues/139)
 
-![Recording 2024-03-11 205735](https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/50899120/e1c72d52-d2cd-4ab9-9001-7c9cca264714)
+
+
 
 # US 4.3.0: Update Vehicle Information
  Links to [**AT-4.3.1**](../issues/141)
 
-![Recording 2024-03-11 210120](https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/50899120/1d59d25f-a2f9-4417-b89a-a3e2457f4e57)
+
 
 # US 4.4.0: Delete Vehicle
  Links to [**AT-4.4.1**](../issues/143)
 
-![Recording 2024-03-11 210209](https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/50899120/2225849f-dc6a-461b-96d8-f42702bb0d29)
+
 
 # US 5.1.0: Create Reservation
  Links to [**AT-5.1.1**](../issues/147)
