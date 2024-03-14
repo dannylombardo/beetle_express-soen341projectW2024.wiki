@@ -71,6 +71,9 @@ https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/15784
  Links to [**AT-4.2.1**](../issues/139)
 
 
+https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/157846531/d45e096b-48de-4dcf-ba8c-ac03084f8d68
+
+
 
 
 # US 4.3.0: Update Vehicle Information
