@@ -19,6 +19,12 @@ https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/15784
 https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/157846531/80ab364b-b3de-459e-a2ee-8f86d507817f
 
 
+# US 1.4.0: Cancel a Reservation
+Links to [**AT-1.4.1**](../issues/166)
+
+
+https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/113855134/4c53532f-527a-42f2-bf77-69e53f03c293
+
 
 # US 3.1.0: Create Users
  Links to [**AT-3.1.1**](../issues/144)
