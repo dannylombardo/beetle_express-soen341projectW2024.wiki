@@ -23,14 +23,14 @@ https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/15784
  Links to [**AT-1.2.1**](../issues/160), [**AT-1.2.2**](../issues/161)
 
 
-https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/50899120/ae1e137c-13dd-4e34-b142-846e7315d449
+https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/50899120/3fb492c6-c23d-4a5f-9b3c-8696f7a9bb81
 
 
-# US 1.3.0: View a Reservation
+# US 1.3.0: Modify a Reservation
  Links to [**AT-1.3.1**](../issues/162), [**AT-1.3.2**](../issues/163)
 
 
-https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/50899120/fcef10f7-b2e3-4ac8-97aa-caab2a09cb47
+https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/50899120/938a258c-ab93-4566-b69d-6016957fa300
 
 
 # US 1.4.0: Cancel a Reservation
