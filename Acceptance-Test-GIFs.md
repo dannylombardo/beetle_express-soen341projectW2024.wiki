@@ -20,7 +20,7 @@ https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/15784
 
 
 # US 1.2.0: View a Reservation
- Links to [**AT-1.2.1**](../issues/160)
+ Links to [**AT-1.2.1**](../issues/160), [**AT-1.2.2**](../issues/161)
 
 
 https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/50899120/ae1e137c-13dd-4e34-b142-846e7315d449
