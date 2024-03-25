@@ -6,49 +6,42 @@ Note: If the videos don't render in the text, try using a different browser.
 
 
 # US 0.1.0: Browse Vehicles for Rent
- Links to [**AT-0.1.1**](../issues/168)
 
 
 https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/157846531/9f305927-4fb7-48b7-8d6f-e3d99bbdef8f
 
 
 # US 1.1.0: Start a Reservation
- Links to [**AT-1.1.1**](../issues/158)
 
 
 https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/157846531/80ab364b-b3de-459e-a2ee-8f86d507817f
 
 
 # US 1.2.0: View a Reservation
- Links to [**AT-1.2.1**](../issues/160), [**AT-1.2.2**](../issues/161)
 
 
 https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/50899120/3fb492c6-c23d-4a5f-9b3c-8696f7a9bb81
 
 
 # US 1.3.0: Modify a Reservation
- Links to [**AT-1.3.1**](../issues/162), [**AT-1.3.2**](../issues/163)
 
 
 https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/50899120/938a258c-ab93-4566-b69d-6016957fa300
 
 
 # US 1.4.0: Cancel a Reservation
-Links to [**AT-1.4.1**](../issues/166), [**AT-1.4.2**](../issues/167)
 
 
 https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/113855134/4c53532f-527a-42f2-bf77-69e53f03c293
 
 
 # US 3.1.0: Create Users
- Links to [**AT-3.1.1**](../issues/144)
 
 
 https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/157846531/8a01ec81-3b3a-4ca8-b88d-8704403d8a7d
 
 
 # US 3.2.0: Read User Information
- Links to [**AT-3.2.1**](../issues/150)
 
 
 https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/157846531/56c9c36d-0d48-4f22-aaf2-4440d22859b8
@@ -56,21 +49,18 @@ https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/15784
 
 
 # US 3.3.0: Update User Information
- Links to [**AT-3.3.1**](../issues/154)
 
 
 https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/157846531/f3f3979c-2a4a-4d27-bf29-8c807b4969be
 
 
 # US 3.4.0: Delete User
- Links to [**AT-3.4.1**](../issues/155)
 
 
 https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/157846531/bcf4de50-5137-4e45-bf18-c7ef6bfe8580
 
 
 # US 4.1.0: Create Vehicle
- Links to [**AT-4.1.1**](../issues/137)
 
 
 https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/157846531/933ee805-103c-45f1-9f43-23128fbe93c6
@@ -78,7 +68,6 @@ https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/15784
 
 
 # US 4.2.0: Read Vehicle Information
- Links to [**AT-4.2.1**](../issues/139)
 
 
 https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/157846531/d45e096b-48de-4dcf-ba8c-ac03084f8d68
@@ -86,7 +75,6 @@ https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/15784
 
 
 # US 4.3.0: Update Vehicle Information
- Links to [**AT-4.3.1**](../issues/141)
 
 
 https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/157846531/b7cf5e57-e27d-4300-aae1-95efbfe58704
@@ -94,7 +82,6 @@ https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/15784
 
 
 # US 4.4.0: Delete Vehicle
- Links to [**AT-4.4.1**](../issues/143)
 
 
 https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/157846531/da1a3353-aee8-41fc-9e1a-1e30bb6636f5
@@ -103,14 +90,12 @@ https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/15784
 
 
 # US 5.1.0: Create Reservation
- Links to [**AT-5.1.1**](../issues/147)
 
 
 https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/157846531/24affb87-787b-4717-b970-cc173665dedd
 
 
 # US 5.2.0: Read Reservation Information
- Links to [**AT-5.2.1**](../issues/149)
 
 
 https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/157846531/add10fcb-8737-4409-a456-e4ccc8279d0e
@@ -118,7 +103,6 @@ https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/15784
 
 
 # US 5.3.0: Update Reservation Information
- Links to [**AT-5.3.1**](../issues/170)
 
 
 https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/157846531/9bf292fc-ae2e-436d-b50d-fe3b0fc7e987
@@ -126,7 +110,6 @@ https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/15784
 
 
 # US 5.4.0: Delete Reservation 
- Links to [**AT-5.4.1**](../issues/153)
 
 
 https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/157846531/fd44f616-0e8b-4b22-ac9d-326a591ab4a3
