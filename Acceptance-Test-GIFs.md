@@ -137,7 +137,17 @@ https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/11385
 
 
 
+# US 7.2.0: Confirm User Reservation for Rental Agreement Review
 
+
+https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/113855134/f3a1a063-9fa4-4263-b479-e648f2f4c02d
+
+
+
+# US 8.1.0: Review Rental Agreement
+
+
+https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/113855134/134e0971-b0cf-40fb-8dec-040ba131351b
 
 
  
