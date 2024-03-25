@@ -114,3 +114,30 @@ https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/15784
 
 https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/157846531/fd44f616-0e8b-4b22-ac9d-326a591ab4a3
 
+
+
+# US 6.1.0: Find Branch with Postal Code
+
+
+https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/113855134/818b085f-c60c-41ad-996f-b41c292a4985
+
+
+ 
+# US 6.2.0: Find Branch with Airport Location
+
+
+https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/113855134/a75bc558-159e-4287-b993-182e700ae78d
+
+
+
+# US 7.1.0: Create New Reservation (CSR)
+
+
+https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/113855134/3c557ffc-be2f-40e7-a59f-057e6a5282b0
+
+
+
+
+
+
+ 
