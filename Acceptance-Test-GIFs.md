@@ -149,5 +149,10 @@ https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/11385
 
 https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/113855134/134e0971-b0cf-40fb-8dec-040ba131351b
 
+# US 8.2.0: Final Billing
+
+
+# US 8.3.0: Payment Settlement
+
 
  
