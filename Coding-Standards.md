@@ -1,4 +1,3 @@
-# As a team it is extremely important to follow a set of rules in which the whole team coordinates. Here is the list of conventions used by the team:
 
 
 # Variable Naming Convention:
