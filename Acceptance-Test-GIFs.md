@@ -174,7 +174,7 @@ https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/11385
 https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/113855134/f557c4ca-f609-48f0-8810-dcabd85c7bb6
 
 
-# US 10.3.0: Purchase Car
+# US 10.3.0: Transaction
 
 
 https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/113855134/d0e996ca-d7cf-4add-a511-fa54432d035a
