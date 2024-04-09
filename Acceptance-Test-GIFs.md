@@ -162,19 +162,19 @@ https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/15784
 https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/157846531/0c92fe00-7574-4ed1-a981-56e70bea2ae4
 
 
-# US 10.1.1 & US 10.1.2: Implement Form for the User Selling
+# US 10.1.0: Implement Form for the User Selling
 
 
 https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/113855134/8f3aaeff-6a0e-45cb-8705-b53f31805994
 
 
-# US 10.2.1 & US 10.2.2: Implement Form for the CSR Buying
+# US 10.2.0: Implement Form for the CSR Buying
 
 
 https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/113855134/f557c4ca-f609-48f0-8810-dcabd85c7bb6
 
 
-# US 10.3.1 & US 10.3.2: Purchase Car
+# US 10.3.0: Purchase Car
 
 
 https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/113855134/d0e996ca-d7cf-4add-a511-fa54432d035a
