@@ -179,3 +179,11 @@ https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/11385
 
 https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/113855134/d0e996ca-d7cf-4add-a511-fa54432d035a
 
+
+# US 10.4.0: Renting a Car with Fidelity points
+
+AT 10.4.1:
+https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/113855134/c19aed2f-99e3-4839-91c4-0a46da6c378a
+
+AT 10.4.2:
+https://github.com/dannylombardo/beetle_express-soen341projectW2024/assets/113855134/5c0595b7-b9ce-48b4-9c06-4993f7e24772
